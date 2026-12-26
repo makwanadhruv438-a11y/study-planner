@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Study Planner</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <h1>Study Planner</h1>
+    <p class="subtitle">Plan your study tasks for the day.</p>
+
+    <form id="task-form" class="task-form">
+      <input id="subject" type="text" placeholder="Subject (e.g. Maths)" required>
+      <input id="topic" type="text" placeholder="Topic (e.g. Fractions)" required>
+      <input id="minutes" type="number" min="5" step="5" value="30" aria-label="Study time in minutes">
+      <button type="submit">Add Task</button>
+    </form>
+
+    <p id="summary" class="summary">No tasks yet. Add your first study task above.</p>
+    <ul id="task-list" class="task-list"></ul>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
